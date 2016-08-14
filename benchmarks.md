@@ -1,8 +1,9 @@
+# Collatz [`rust`]
 
-[`48c740b`](/Emilgardis/problems/tree/48c740b92156caa1c10932e3ea98ddcadedbf945)
-```
-test collatz_1_to_1e6_with_sieve    ... bench: 1,180,802,665 ns/iter (+/- 72,286,332)
-test collatz_1_to_1e6_without_sieve ... bench: 821,396,934 ns/iter (+/- 53,101,234)
-test collatz_8500411_for            ... bench:       1,266 ns/iter (+/- 96)
-test collatz_8500411_while_let      ... bench:       1,298 ns/iter (+/- 368)
-```
+| [`48c740b`](/Emilgardis/problems/tree/48c740b92156caa1c10932e3ea98ddcadedbf945) | |
+|-------|---:|
+test collatz_1_to_1e6_with_sieve    ... |1,180,802,665 ns/iter (+/- 72,286,332)|
+test collatz_1_to_1e6_without_sieve ... |821,396,934 ns/iter (+/- 53,101,234)
+test collatz_8500411_for            ... |1,266 ns/iter (+/- 96)
+test collatz_8500411_while_let      ... |1,298 ns/iter (+/- 368)
+
